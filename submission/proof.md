@@ -73,11 +73,13 @@ The internal minima add since the two internal operators act on separate factors
 $$
  D(s,u')\le\tfrac32 D(t,u). \tag{6}
 $$
-Indeed list each skew set in decreasing column order and, within a column, from bottom to top. This is a corner-removal order: the retained subdiagram is left- and top-justified. The sorted lists still match in the required direction. With $l$ boxes left before a step, write $(i,j)$ for the lower removal and $(I,J)$ for the upper, $J\ge j$. Their respective drops in $\theta$ are $d=l-j+i-1$ and $e=l-J+I-1$. As in the one-box estimate of [1,2],
+Indeed list each skew set in decreasing column order and, within a column, from bottom to top. This is a corner-removal order: the retained subdiagram is left- and top-justified. Take a matching with upper column $J$ at least the lower column $j$. Every upper first-column box must be matched to a lower first-column box. Match these upper boxes bottom first to the **bottommost** available lower first-column boxes in the same order, permuting the lower first-column partners as necessary. This preserves the column inequalities. For such pairs the upper row $I$ is at most the lower row $i$ since $s$ initially has at most as many rows as $t$.
+
+We match terms of a **sum**, not necessarily simultaneous removal steps. Write $l$ for the size just before the upper removal. The two lists of pre-removal sizes are both $a+b,\ldots,a+1$, so in the sum we may use the upper size for both size terms. Therefore
 $$
- 3d-2e=l-J+3i-1-2I+3(J-j).
+ 3D(t,u)-2D(s,u')=\sum_{\rm pairs}\big[l-J+3i-1-2I+3(J-j)\big].
 $$
-If $J\ge2$ this is nonnegative by $l\ge IJ$ and $i\ge1$. If $J=1$, both removals are in column one. Here $I\le i$: initially the upper first column was no taller, and by this step at least as many first-column boxes have been removed above as below. The displayed slack is again nonnegative. Summing proves (6).
+For $J\ge2$ the summand is nonnegative by $l\ge IJ$ and $i\ge1$. For $J=1$ we have $j=1$ and $I\le i$, again giving a nonnegative term. This proves (6). This is the summed version of the one-box estimate of [1,2].
 
 **A succession of horizontal strips.** For (5) we will find $u'\unrhd u$ satisfying (6) with $v_+(s,u')\unrhd v_+(t,u)$. From $t$ remove the skew diagram by strips: at step $f=1,\ldots,\max c_j$ remove one box in each column with $c_j\ge f$. The resulting column heights are $\max(u^\top_j,t^\top_j-f)$, a partition.
 
