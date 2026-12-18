@@ -1,0 +1,3 @@
+Strict dominance / inner cases, small and large exterior: 19628 17052 sharp positive cross cases 8
+{'skew': 1399, 'supports': 2527, 'rates': 72070, 'unit_fail': 899, 'strict_below_sharp_fail': 15}
+Exact sector minima: 190 wrong extremum detected: 77
